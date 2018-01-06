@@ -1,0 +1,14 @@
+# Welcome to the erpnextswiss wiki!
+
+This wiki contains information to ERPNextSwiss, an application for ERPNext containing Switzerland-specific use cases.
+
+ERPNext (https://www.erpnext.org) is a global, leading, cloud based open source enterprise resource planning software. ERPNext is a trademark by Frappé Technologies.
+
+The ERPNextSwiss application adds country-specific features to this platform such as bank, tax and payment integrations.
+
+### Contents
+* [[Bank import]]
+* [[Payment export]]
+
+### General information
+Refer to the README of this project.
