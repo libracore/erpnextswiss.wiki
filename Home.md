@@ -7,8 +7,11 @@ ERPNext (https://www.erpnext.org) is a global, leading, cloud based open source 
 The ERPNextSwiss application adds country-specific features to this platform such as bank, tax and payment integrations.
 
 ### Contents
-* [[Bank import]]
-* [[Payment export]]
+* Banking
+    * [[Bank import]]
+    * [[Payment export]]
+* Taxes
+    * [[Exchange rates]]
 
 ### General information
 Refer to the README of this project.
