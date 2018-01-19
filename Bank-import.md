@@ -9,3 +9,14 @@ The bank import function is a concept to import bank account statements previous
 ## Notes:
 * Make sure that the name of the customer is identical to the one the bank reports. This is used to link the payment to a customer party. If no customer with a specific name is found, Guest is applied.
 * When using auto submit: make sure that the year where the booking occurs is listed as Fiscal Year and is not yet disabled.
+
+## Supported banks
+The following bank statement extracts are supported (feel free to contribute for more)
+
+| Bank          | Unique ID          | End-to-end reference | Supported          | Recommended        |
+| ------------- | ------------------ | -------------------- | ------------------ | ------------------ |
+| UBS           | :heavy_check_mark: | :heavy_check_mark:   | :heavy_check_mark: | :heavy_check_mark: |
+| ZKB           | :heavy_check_mark: | :heavy_check_mark:   | :heavy_check_mark: | :heavy_check_mark: |
+| Raiffesien    | :x:                | :heavy_check_mark:   | :heavy_check_mark: | :o:                |
+| Credit Suisse | :x:                | :x:                  | :x:                | :x:                |
+| Migrosbank    | :x:                | :x:                  | :x:                | :x:                |
