@@ -9,9 +9,12 @@ The ERPNextSwiss application adds country-specific features to this platform suc
 ### Contents
 * Banking
     * [[Bank import]]
+    * [[Match payments]]
     * [[Payment export]]
 * Taxes
     * [[Exchange rates]]
 
 ### General information
 Refer to the README of this project.
+
+See also [[Release notes]]
