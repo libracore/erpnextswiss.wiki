@@ -13,6 +13,9 @@ The ERPNextSwiss application adds country-specific features to this platform suc
     * [[Payment export]]
 * Taxes
     * [[Exchange rates]]
+    * [[VAT declaration]]
+* Human resources
+    * [[Salary certificate]]
 
 ### General information
 Refer to the README of this project.
