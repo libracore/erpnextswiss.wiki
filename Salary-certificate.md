@@ -10,12 +10,16 @@ Make sure to start with a proper dataset
 * Salary slips must be recorded and submitted
 
 ## Salary components 
-| Component | Abbreviation | Type         |
-|-----------|--------------|--------------|
-| Base      | B            | Income       |
-| AHV       | AHV          | Deduction    |
-| Pension   | PK           | Deduction    |
+The abbreviation is the database key for the salary certificate aggregation.
 
+| Component | Abbreviation | Type         | Calculation example |
+|-----------|--------------|--------------|---------------------|
+| Base      | B            | Income       | base                |
+| AHV       | AHV          | Deduction    | 0.05125 * base      |
+| Pension   | PK           | Deduction    |                     |
+| ALV       | ALV          | Deduction    | 0.011 * base        |
+| NBUV      | NBUV         | Deduction    |                     |
+ 
 # Usage
 * Navigate to the Salary Certificate List
 * Click new
