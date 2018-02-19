@@ -1,5 +1,7 @@
 The salary certificate ("Lohnausweis") is the official declaration of salary required for tax declaration. This DocType will create salary certificatey for each employee based on the salary slips issued, using the official format.
 
+![Print preview of a salary certificate](https://github.com/libracore/erpnextswiss/blob/develop/erpnextswiss/docs/screenshots/ERPNextSwiss_Lohnausweis_Druckvorschau.png)
+
 # Prerequisites
 Make sure to start with a proper dataset
 * Employees must be correctly recorded
