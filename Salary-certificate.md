@@ -8,6 +8,7 @@ Make sure to start with a proper dataset
 * Employees must include their address and social security number
 * Company must be correctly recorded, inlcuding the company address
 * Salary slips must be recorded and submitted
+* Users must be correctly recorded with first name, last name and phone number
 
 ## Salary components 
 The abbreviation is the database key for the salary certificate aggregation.
