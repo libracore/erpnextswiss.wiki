@@ -7,6 +7,13 @@ Make sure to start with a proper dataset
 * Company must be correctly recorded, inlcuding the company address
 * Salary slips must be recorded and submitted
 
+## Salary components 
+| Component | Abbreviation | Type         |
+|-----------|--------------|--------------|
+| Base      | B            | Income       |
+| AHV       | AHV          | Deduction    |
+| Pension   | PK           | Deduction    |
+
 # Usage
 * Navigate to the Salary Certificate List
 * Click new
