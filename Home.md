@@ -8,11 +8,11 @@ The ERPNextSwiss application adds country-specific features to this platform suc
 
 ### Contents
 * Banking
-    * [[Bank import]]
-    * [[Match payments]]
-    * [[Payment export]]
+    * [[Bank import]] to read bank transactions 
+    * [[Match payments]] to match received payments against receivables
+    * [[Payment export]] to automatically perform payments from ERPNext (payables)
 * Taxes
-    * [[Exchange rates]]
+    * [[Exchange rates]] to automatically import ESTV currency exchange rates
     * [[VAT declaration]]
 * Human resources
     * [[Salary certificate]]
