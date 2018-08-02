@@ -18,6 +18,7 @@ The ERPNextSwiss application adds country-specific features to this platform suc
     * [[Salary certificate]]
 * General
     * [[Label Printer]]
+    * [[Pincode lookup]]
 
 ### General information
 Refer to the README of this project.
