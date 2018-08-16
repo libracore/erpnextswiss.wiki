@@ -11,6 +11,7 @@ The ERPNextSwiss application adds country-specific features to this platform suc
     * [[Bank import]] to read bank transactions 
     * [[Match payments]] to match received payments against receivables
     * [[Payment export]] to automatically perform payments from ERPNext (payables)
+    * Support for [[QR Code Sales Invoices]], [[ESR Sales Invoices]]
 * Taxes
     * [[Exchange rates]] to automatically import ESTV currency exchange rates
     * [[VAT declaration]]
