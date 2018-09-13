@@ -1,3 +1,10 @@
+## General
+Install issue with dependecy hashlib on Debian-based systems: the installation of the requirements might fail with an error message "Command "python setup.py egg_info" failed with error code 1 in /tmp/pip-install-QLO5Z_/hashlib/". Resolve this with
+
+    $ sudo rm /usr/lib/python2.7/lib-dynload/_hashlib.x86_64-linux-gnu.so
+
+Then repeat the update.
+
 ## v0.3.6
 * access for pages to include Accounts User (and removed User which no longer exists in ERPNext)
 * additional fixtures for simpler payments (supplier: IBAN, BIC, ESR PartNo; purchase invoice: payment type, ESR ref)
