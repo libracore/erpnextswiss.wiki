@@ -8,8 +8,12 @@ The ERPNextSwiss application adds country-specific features to this platform suc
 
 ### Contents
 * Banking
-    * [[Bank import]] to read bank transactions 
-    * [[Match payments]] to match received payments against receivables
+    * [[Bank wizard]] to read camt (053/054) files into payment entries and automatically match them
+    * [[Payment proposal]] to create payment files (pain.001) from open purchase invoices
+    * [[Direct debit proposal]] to create payment files (pain.008) from open sales invoice (LSV)
+    * [[Payment reminder]] to create payment reminders for overdue sales invoices
+    * [[Bank import]] to read bank transactions from CSV or camt files
+    * [[Match payments]] to match received payments against receivables (including ESR reference matching)
     * [[Payment export]] to automatically perform payments from ERPNext (payables)
     * Support for [[QR Code Sales Invoices]], [[ESR Sales Invoices]]
 * Taxes
@@ -18,8 +22,10 @@ The ERPNextSwiss application adds country-specific features to this platform suc
 * Human resources
     * [[Salary certificate]]
 * General
-    * [[Label Printer]]
-    * [[Pincode lookup]]
+    * [[Label Printer]] to create custom labels
+    * [[Pincode lookup]] to automate pincode to city lookups (address)
+* Integrations
+    * [[Abacus export]] to export financial transactions to Abacus
 
 ### General information
 Refer to the README of this project.
