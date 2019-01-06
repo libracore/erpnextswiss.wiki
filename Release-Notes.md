@@ -9,7 +9,11 @@ Then repeat the update.
 * New feature: [Dynamic newsletter content](https://github.com/libracore/erpnextswiss/wiki/Dynamic-newsletter-content)
 
 ## v1.0.0
-* Release of the new "fin2" banking intgration: bank wizard (for camt files including matching), payment proposals, direct debit proposals, payment reminders
+* Release of the new "fin2" banking intgration: 
+    * bank wizard (for camt files including matching)
+    * payment proposals
+    * direct debit proposals
+    * payment reminders
 
 ## v0.3.6
 * access for pages to include Accounts User (and removed User which no longer exists in ERPNext)
