@@ -36,13 +36,14 @@ With the above script, there is a "Dynamic send" button available. Pressing this
 ## Available variables
 Make sure to exactly match tag (including whitespaces).
 
-| Tag               | Content               |
-|-------------------|-----------------------|
-| {{ first_name }}  | contact.first_name    |
-| {{ last_name }}   | contact.last_name     |
-| {{ salutation }}  | contact.salutation    |
-| {{ department }}  | contact.department    |
-| {{ designation }} | contact.designation   |
+| Tag                      | Content                    |
+|--------------------------|----------------------------|
+| {{ first_name }}         | contact.first_name         |
+| {{ last_name }}          | contact.last_name          |
+| {{ salutation }}         | contact.salutation         |
+| {{ letter_salutation }}  | contact.letter_salutation  |
+| {{ department }}         | contact.department         |
+| {{ designation }}        | contact.designation        |
 
 Sample message
 
