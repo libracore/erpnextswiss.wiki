@@ -18,8 +18,11 @@ The following bank statement extracts are supported (feel free to contribute for
 | UBS           | :heavy_check_mark: | :heavy_check_mark:   | :heavy_check_mark: | :heavy_check_mark: |
 | ZKB           | :heavy_check_mark: | :heavy_check_mark:   | :heavy_check_mark: | :heavy_check_mark: |
 | Raiffeisen    | :x:                | :heavy_check_mark:   | :heavy_check_mark: | :o:                |
-| Credit Suisse | :x:                | :x:                  | :x:                | :x:                |
-| Migrosbank    | :x:                | :x:                  | :x:                | :x:                |
+| Credit Suisse | :x:                | :x:                  | :heavy_check_mark: | :x:                |
+| Migrosbank    | :x:                | :x:                  | :heavy_check_mark: | :x:                |
+| Volksbank     | :x:                | :x:                  | :heavy_check_mark: | :o:                |
+| Sparkasse     | :x:                | :x:                  | :heavy_check_mark: | :o:                |
+| Any (templated) | ?                | ?                    | ?                  | ?                  |
 
 ## Supported banks (CAMT)
 As CAMT is a standardised format (ISO 20022), technically any bank is supported. The following banks are tested
@@ -30,3 +33,6 @@ As CAMT is a standardised format (ISO 20022), technically any bank is supported.
 | Raiffeisen    | :heavy_check_mark: | 
 | Migrosbank    | :heavy_check_mark: | 
 | Postfinance   | :heavy_check_mark: | 
+
+## CSV templating
+With the csv templating function, any bank csv can be modeled and imported using the bank import.
