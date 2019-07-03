@@ -16,3 +16,7 @@ The ZUGFeRD module in ERPNextSwiss provides an implementation according to EN 16
 
 ### New purchase invoice
 * Click the button From e-PDF. Select the PDF-invoice with the electronic invoice. The values will be fetched
+
+# System configuration notes
+In order for ZUGFeRD to work properly, a well-working system configuration is essential. Especially,
+* Sales Taxes
