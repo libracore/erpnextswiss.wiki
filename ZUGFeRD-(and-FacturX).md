@@ -19,5 +19,6 @@ The ZUGFeRD module in ERPNextSwiss provides an implementation according to EN 16
 
 # System configuration notes
 In order for ZUGFeRD to work properly, a well-working system configuration is essential. Especially,
+* Company: address
 * Sales Taxes
 * VAT numbers on customers and suppliers
