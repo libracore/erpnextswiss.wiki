@@ -22,3 +22,28 @@ In order for ZUGFeRD to work properly, a well-working system configuration is es
 * Company: address
 * Sales Taxes
 * VAT numbers on customers and suppliers
+
+### Sales Invoice Custom Script
+To be able to download an ZUGFeRD-PDF add this custom script
+
+```
+frappe.ui.form.on('Sales Invoice', {
+    refresh: function(frm) {
+        frm.add_custom_button(__("Download e-PDF"), function() 
+        {
+                generate_zugferd_pdf(frm)
+        });
+    }
+});
+
+
+function generate_zugferd_pdf(frm) {
+    var w = window.open(
+    frappe.urllib.get_full_url("/api/method/erpnextswiss.erpnextswiss.zugferd.zugferd.download_zugferd_pdf?"						
+    + "sales_invoice_name=" + encodeURIComponent(frm.doc.name)
+        ));
+	    if (!w) {
+                frappe.msgprint(__("Please enable pop-ups")); return;
+                    }
+}
+```
