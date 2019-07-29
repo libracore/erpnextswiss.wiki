@@ -24,7 +24,7 @@ In order for ZUGFeRD to work properly, a well-working system configuration is es
 * VAT numbers on customers and suppliers
 
 ### Sales Invoice Custom Script
-To be able to download an ZUGFeRD-PDF add this custom script
+To be able to download an ZUGFeRD-PDF, add this custom script.
 
 ```
 frappe.ui.form.on('Sales Invoice', {
