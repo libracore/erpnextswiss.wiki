@@ -8,10 +8,27 @@ For the forms, where the lookup should take place, include a custom script like
     frappe.ui.form.on("Address", {
         pincode: function(frm) {
             if (frm.doc.pincode) {
-	        get_city_from_pincode(frm.doc.pincode, 'city');
+                get_city_from_pincode(frm.doc.pincode, 'city');
             }
         }
     });
 
 ## Usage
 Enter a pincode and hit tab. The lookup will try to find the code. If it finds it, it will fetch the city to the target field. If there are multiple matches, there is a select dialog to choose.
+
+## Distance calculation
+The pincode module allows you to automatically calculate the distance between 2 pincodes (based on latitude/longitude, geographical distance, not actual road distance). This is especially useful when automatically computing the shipping cost.
+
+    function get_distance(pincode) {
+        frappe.call({
+           method: 'erpnextswiss.erpnextswiss.doctype.pincode.pincode.get_distance',
+           args: {
+               pincode1: '8400',
+               pincode2: pincode
+           },
+           callback: function(r) {
+                var distance = r.message;
+                frappe.msgprint("Distance to Winterthur is " + distance + " km.");
+           } 
+        });
+    }
