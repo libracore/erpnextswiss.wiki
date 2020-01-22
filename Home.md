@@ -23,7 +23,7 @@ The ERPNextSwiss application adds country-specific features to this platform suc
     * [[Salary certificate]]
 * General
     * [[Label Printer]] to create custom labels
-    * [[Pincode lookup]] to automate pincode to city lookups (address)
+    * [[Pincode lookup]] to automate pincode to city lookups (address) and also distance calculation
     * [[Dynamic newsletter content]] to personalise newsletter content
 * Integrations
     * [[Abacus export]] to export financial transactions to Abacus
