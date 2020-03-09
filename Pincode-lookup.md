@@ -32,3 +32,6 @@ The pincode module allows you to automatically calculate the distance between 2 
            } 
         });
     }
+
+## Disclaimer
+This repository contains reference data for several countries in the public folder. Most countries are derived from data from [http://www.geonames.org](www.geonames.org). If you are looking for other countries, please refer to [http://www.geonames.org](www.geonames.org)
