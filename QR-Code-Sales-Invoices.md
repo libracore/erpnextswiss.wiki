@@ -1,6 +1,6 @@
 <p>The new QR sales invoices which in Switzerland officially start on 30.06.2020, rise some questions.
 
-Please follow this link for further information: <a href=”https://www.libracore.com/blog/libracore/austausch-einzahlungsscheine-durch-qr-rechnung-per-30-juni-2020”>libracore blog</a></p>
+Please follow this link for further information: libracore blog](https://www.libracore.com/blog/libracore/austausch-einzahlungsscheine-durch-qr-rechnung-per-30-juni-2020)</p>
 
 
 <p><b>In short:</b><br>
