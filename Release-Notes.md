@@ -5,6 +5,9 @@ Install issue with dependecy hashlib on Debian-based systems: the installation o
 
 Then repeat the update.
 
+## v1.9.4
+* Bank Wizard: improved company matching for multi-company environments
+
 ## v1.1.0
 * New feature: [Dynamic newsletter content](https://github.com/libracore/erpnextswiss/wiki/Dynamic-newsletter-content)
 
