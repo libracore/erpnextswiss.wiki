@@ -47,3 +47,19 @@ function generate_zugferd_pdf(frm) {
                     }
 }
 ```
+
+# FAQ
+## PDFs are generated but have no factur-x content
+The system will fall back to normal PDF generation, if anything with the factur-x module fails. In this case, check the Error Log. It will contain a record with the error.
+
+### Missing data
+In case some mandatory information is missing, the factur-x creation fails. Notably
+* missing address
+* missing payment terms
+
+### factur-x error
+In case you observe `The second argument of the method generate_facturx must be either a string, an etree.Element() object or a file (it is a <class 'bytes'>).`, you might be using an old version of factur-x. Please remove and install the current version using
+
+    $ cd /home/frappe/frappe-bench
+    $ env/bin/pip uninstall factur-x
+    $ env/bin/pip install factur-x
