@@ -31,7 +31,7 @@ frappe.ui.form.on('Sales Invoice', {
     refresh: function(frm) {
         frm.add_custom_button(__("Download e-PDF"), function() 
         {
-                generate_zugferd_pdf(frm)
+            generate_zugferd_pdf(frm);
         });
     }
 });
@@ -43,8 +43,8 @@ function generate_zugferd_pdf(frm) {
     + "sales_invoice_name=" + encodeURIComponent(frm.doc.name)
         ));
 	    if (!w) {
-                frappe.msgprint(__("Please enable pop-ups")); return;
-                    }
+            frappe.msgprint(__("Please enable pop-ups")); return;
+        }
 }
 ```
 
