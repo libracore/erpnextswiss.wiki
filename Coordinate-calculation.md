@@ -1,4 +1,4 @@
-The coordinate calculation allows to convert LV03 and WGS84/GPS coordinates.
+The coordinate calculation allows to convert LV95, LV03 and WGS84/GPS coordinates.
 
 # Usage
 To use the coordinate converter within ERPNext, include it like this
