@@ -19,6 +19,7 @@ The ERPNextSwiss application adds country-specific features to this platform suc
 * Taxes
     * [[Exchange rates]] to automatically import ESTV currency exchange rates
     * [[VAT declaration]]
+    * [[Zefix]]
 * Human resources
     * [[Salary certificate]]
 * General
@@ -26,6 +27,7 @@ The ERPNextSwiss application adds country-specific features to this platform suc
     * [[Pincode lookup]] to automate pincode to city lookups (address) and also distance calculation
     * [[Coordinate calculation]] to convert Swiss LV03 and GPS coordinates
     * [[Dynamic newsletter content]] to personalise newsletter content
+    * [[Zefix]]
 * Integrations
     * [[Abacus export]] to export financial transactions to Abacus
 
