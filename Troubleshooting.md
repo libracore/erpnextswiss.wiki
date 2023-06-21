@@ -12,4 +12,4 @@ If you experience issues during the installation on Python 3.6:
 ## In case of ImportError: libGL.so.1: cannot open shared object file: No such file or directory
 You are missing some dependencies. Run
 
-    $ sudo apt update && sduo apt install ffmpeg libsm6 libxext6
+    $ sudo apt update && sudo apt install ffmpeg libsm6 libxext6
