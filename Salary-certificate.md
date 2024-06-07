@@ -16,7 +16,7 @@ The abbreviation is the database key for the salary certificate aggregation.
 | Component | Abbreviation | Type         | Calculation example |
 |-----------|--------------|--------------|---------------------|
 | Base      | B            | Income       | base                |
-| AHV       | AHV          | Deduction    | 0.05125 * base      |
+| AHV       | AHV          | Deduction    | 0.053 * base      |
 | Pension   | PK           | Deduction    |                     |
 | ALV       | ALV          | Deduction    | 0.011 * base        |
 | NBUV      | NBUV         | Deduction    |                     |
